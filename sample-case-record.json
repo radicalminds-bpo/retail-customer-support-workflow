@@ -1,0 +1,20 @@
+{
+  "case_id": "RCD-DEMO-0001",
+  "customer_reference": "CUSTOMER-REDACTED",
+  "order_reference": "ORDER-DEMO-0001",
+  "product_category": "Home appliance",
+  "product_model": "MODEL-EXAMPLE",
+  "issue_category": "Installation follow-up",
+  "issue_description": "Customer requested an update on installation status.",
+  "channel": "Phone",
+  "priority": "Medium",
+  "case_status": "Pending Service Partner",
+  "assigned_team": "Installation Coordination",
+  "case_owner": "Agent-001",
+  "next_action": "Request a status update from the authorised service partner.",
+  "follow_up_date": "YYYY-MM-DD",
+  "last_customer_update": "YYYY-MM-DD",
+  "resolution_notes": "",
+  "closure_status": "Open",
+  "is_illustrative_example": true
+}
