@@ -5,6 +5,14 @@ A practical, reusable guide for retail and consumer-durables teams managing post
 **Maintained by:** Radical Minds  
 **Website:** https://www.radicalminds.in/  
 **Industry resource:** https://www.radicalminds.in/industries/retail-consumer-durables
+## Table of Contents
+
+1. [Customer Support Workflow](customer-support-workflow.md)
+2. [Case Statuses](case-statuses.md)
+3. [Escalation Process](escalation-process.md)
+4. [Customer Communication Templates](customer-communication-templates.md)
+5. [KPIs and Reporting](kpis-and-reporting.md)
+6. [Launch Checklist](launch-checklist.md)
 
 ## What this repository contains
 
